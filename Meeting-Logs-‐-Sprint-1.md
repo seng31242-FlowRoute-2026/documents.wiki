@@ -29,4 +29,4 @@
 
 ## General Team Notes
 * Sanira successfully populated the initial backlog. The team is now focusing on assigning these issues to ensure no one exceeds their 12-hour Sprint 1 capacity.
-* Next stand-up scheduled for Tuesday at 8:00 PM.
+* Next stand-up scheduled for Wednesday at 8:00 PM.
