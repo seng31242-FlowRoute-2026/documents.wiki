@@ -8,7 +8,7 @@
 ## Updates
 
 **Sanira:**
-* *Done:* Created the GitHub Organization, initialized the core repositories, and successfully drafted/published all 20 initial issues to the backlog.
+* *Done:* Created the GitHub Organization, initialized the core repositories, and successfully drafted/published initial issues to the backlog.
 * *Doing:* Configuring the GitHub Project board custom fields and linking the repositories.
 * *Blockers:* Waiting on all team members to accept their GitHub organization invites.
 
